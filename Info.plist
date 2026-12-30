@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<!-- Never change this: macOS ties permissions and settings to it. -->
+<key>CFBundleIdentifier</key><string>local.xreal-workspace</string>
+<key>CFBundleName</key><string>Widefield</string>
+<key>CFBundleDisplayName</key><string>Widefield</string>
+<key>CFBundleExecutable</key><string>Widefield</string>
+<key>CFBundleIconFile</key><string>AppIcon</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>1.0</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>LSApplicationCategoryType</key><string>public.app-category.productivity</string>
+<key>LSMinimumSystemVersion</key><string>27.0</string>
+<key>NSHumanReadableCopyright</key><string>GPL-3.0 licence. Not made or supported by XREAL.</string>
+<key>NSLocalNetworkUsageDescription</key><string>Reads head movement, and the Eye camera if you use the room, from your glasses over their USB connection.</string>
+<key>NSHighResolutionCapable</key><true/>
+</dict></plist>
